@@ -28,7 +28,8 @@ To perform structural analysis of a simply supported beam using the Simulation a
 10. Analyse the simulation results and identify the maximum stress and displacement regions.
 
 **OUTCOME**
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-10 at 11 46 16 AM (1)" src="https://github.com/user-attachments/assets/cb1aeec2-a9ca-4cc1-a623-beef19e6fca2" />
+<img width="1600" height="725" alt="image" src="https://github.com/user-attachments/assets/c66b4757-70b3-4a74-b477-e0a6abeaf314" />
+
 
 
 ## Result

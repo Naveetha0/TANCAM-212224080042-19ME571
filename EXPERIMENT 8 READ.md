@@ -26,7 +26,8 @@ To create and modify complex surface geometry using the Fill and Trim features i
 10. Inspect the final surface geometry and verify the result.
 
 **OUTCOME**
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-10 at 11 46 16 AM" src="https://github.com/user-attachments/assets/28159c90-260c-4200-b5d8-82b65aa91dfd" />
+<img width="1913" height="776" alt="Screenshot 2026-12-28 120005" src="https://github.com/user-attachments/assets/abf6171b-b743-42cb-bb65-a75e60e8c08d" />
+
 
 
 ## Result
